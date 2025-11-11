@@ -1,0 +1,5 @@
+{
+  "name": "AI Mockup Generator",
+  "description": "An application that allows you to generate personalized mockups by providing a reference image and a descriptive prompt, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
